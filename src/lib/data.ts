@@ -149,6 +149,18 @@ export const trendingProducts: TrendingProduct[] = [
   },
 ];
 
+export const currentUser = {
+  name: "Alex Johnson",
+  membership: "Gold Member",
+  avatar:
+    "https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=300&auto=format&fit=crop",
+  stats: {
+    points: 2450,
+    orders: 3,
+    saved: 12,
+  },
+};
+
 export const initialCart: { product: Product; quantity: number }[] = [
   {
     product: {
